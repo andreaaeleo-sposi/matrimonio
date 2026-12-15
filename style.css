@@ -1,0 +1,85 @@
+@font-face{font-family:Fell;font-style:italic;src:url(assets/fonts/im-fell-dw-pica-italic.woff2) format("woff2")}
+@font-face{font-family:"Fell SC";src:url(assets/fonts/im-fell-dw-pica-sc.woff2) format("woff2")}
+:root{color-scheme:light;--red:#9A2221;--u:min(.2801vw,.19svh)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#f1eeec url(assets/carta.jpg) 0 0/500px;color:var(--red);font:italic 21px/1.4 Fell,"IM Fell DW Pica",Georgia,serif;overflow-x:clip;-webkit-text-size-adjust:100%}
+svg{display:block;fill:var(--red)}
+section{position:relative;text-align:center}
+.col{width:min(100% - 40px,430px);margin:auto}
+.sc{font-family:"Fell SC",Georgia,serif;font-style:normal}
+a,button{color:inherit;font:inherit;-webkit-tap-highlight-color:transparent}
+:focus-visible{outline:2px solid var(--red);outline-offset:4px;border-radius:8px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+#hero{height:max(100svh - 34px,calc(500*var(--u)),520px);overflow:hidden}
+#hero .title{position:absolute;left:50%;top:9%;width:calc(258*var(--u));transform:translateX(-50%)}
+#hero .cake{position:absolute;left:0;bottom:50px;height:calc(330*var(--u));width:auto}
+#hero .who{position:absolute;right:calc(16*var(--u));top:36%;bottom:70px;width:calc(184*var(--u));display:flex;flex-direction:column;justify-content:space-evenly;align-items:center}
+#hero .names{width:100%}
+#hero .date{width:74%}
+@media(min-aspect-ratio:1/1){#hero .cake{height:70svh}#hero .who{right:auto;left:56%;width:calc(230*var(--u));justify-content:center;gap:9svh}#hero .title{width:calc(330*var(--u))}}
+@keyframes scrivi{from{clip-path:inset(-10% 100% -10% 0)}to{clip-path:inset(-10% 0 -10% 0)}}
+#hero .title{animation:scrivi 1.3s .15s ease-in-out backwards}
+#hero .names{animation:scrivi 1.3s 1s ease-in-out backwards}
+#hero .date{animation:scrivi 1s 2s ease-in-out backwards}
+.brk{position:relative;height:68px}
+.brk a{position:absolute;left:50%;top:0;margin-left:-34px;width:68px;height:68px;display:block}
+.brk path{fill:none;stroke:var(--red);stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+@keyframes giu{50%{transform:translateY(4px)}}
+.brk .fr{animation:giu 1.8s ease-in-out infinite}
+#dove{padding:72px 0 40px}
+.lato{width:min(100% - 32px,860px);margin:auto;display:grid;grid-template-columns:minmax(0,43fr) minmax(0,57fr);gap:clamp(12px,5vw,72px);align-items:center}
+.car{width:100%;height:auto}
+#dove p{margin:0;font-size:clamp(16.5px,4.500vw,25px);line-height:1.42}
+#dove .villa{width:min(100%,330px);margin:clamp(18px,5vw,28px) auto clamp(16px,4.500vw,26px)}
+.btn{display:inline-flex;align-items:center;gap:12px;margin-top:28px;padding:11px 20px 12px;min-height:56px;border:1.6px solid var(--red);border-radius:30px 26px 32px 24px/26px 32px 25px 30px;text-decoration:none;font-size:clamp(18px,4.700vw,23px);line-height:1.2;transition:background .2s,color .2s}
+.btn svg{flex:none;width:24px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.btn:hover,.btn:active{background:var(--red);color:#f6f3f1}
+#pensiero{padding:96px 0 60px}
+.card{width:min(100% - 40px,860px);margin:auto;display:grid;grid-template-columns:minmax(0,27fr) minmax(0,73fr);column-gap:clamp(14px,5vw,60px)}
+.card h2{grid-column:1/-1;margin:0 0 34px}
+.card .pens{width:min(94%,560px)}
+.card .flower{width:100%;max-width:190px;margin-top:26px}
+.row{display:block;width:100%;padding:24px 0 20px;border:0;border-bottom:1.3px solid var(--red);background:none;cursor:pointer;text-align:center}
+.row:first-child{padding-top:0}.row:last-of-type{border:0}
+.row .lab{height:19px;margin:0 auto 12px}
+.row#c-int .lab{height:20px}
+.row b{display:block;font-weight:400;font-size:clamp(22px,6.200vw,31px);line-height:1.25}
+.row b span{display:inline-block;white-space:nowrap}
+.row i{display:inline-flex;align-items:center;gap:7px;margin-top:9px;font-size:16px;line-height:1.5}
+.row i svg{width:14px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linejoin:round}
+@media(min-width:760px){.card{grid-template-columns:minmax(0,46fr) minmax(0,54fr)}.card h2{grid-column:1;margin:0}.card .flower{grid-column:1;max-width:170px;margin:38px 0 0 60px}.dati{grid-column:2;grid-row:1/3}.card .pens{width:100%}}
+#fine{padding:84px 0 96px}
+#fine .fine{width:min(100%,410px);margin:0 auto 46px}
+#fine .seal{position:relative;width:132px;height:132px;margin:auto;display:grid;place-items:center}
+#fine .ring{position:absolute;inset:0;fill:none;stroke:var(--red);stroke-width:1.700}
+#fine .al{width:70px}
+@media(max-width:699px){
+ :root{--u:min(.2801vw,.17svh)}
+ #hero .title{top:8%;width:calc(292*var(--u))}
+ #hero .cake{bottom:34px;height:calc(372*var(--u))}
+ #hero .who{top:auto;bottom:34px;height:calc(372*var(--u));right:calc(14*var(--u));width:calc(190*var(--u));display:block}
+ #hero .names{margin-top:calc(52*var(--u))}
+ #hero .date{width:calc(146*var(--u));margin:calc(52*var(--u)) 0 0 auto}
+ #dove{padding:52px 0 30px}
+ .lato{width:min(100% - 32px,480px);grid-template-columns:minmax(0,49fr) minmax(0,51fr);gap:30px 12px}
+ #dove p{font-size:clamp(17px,4.700vw,23px)}
+ #dove .villa{width:100%;margin:16px 0 0}
+ #dove .b{grid-column:1/-1}
+ #dove .b p{font-size:clamp(20px,5.500vw,26px)}
+ .btn{display:flex;justify-content:center;width:100%;margin-top:24px;min-height:60px;font-size:clamp(21px,5.700vw,26px)}
+ .btn br{display:none}
+ #pensiero{padding:76px 0 40px}
+ .card{display:block;width:min(100% - 40px,480px)}
+ .card h2{margin:0}
+ .card .pens{width:100%}
+ .card .flower{width:27%;margin:-6px 0 4px auto}
+ .row,.row:first-child{display:grid;grid-template-columns:1fr auto;align-items:center;gap:10px;padding:22px 0 20px;text-align:left}
+ .row .lab{margin:0;width:auto;justify-self:start}
+ .row i{grid-column:2;grid-row:1;margin:0;font-size:17px}
+ .row b{grid-column:1/-1;font-size:clamp(20px,6.200vw,30px)}
+ .row b.sc{font-size:min(6.050vw,29px);white-space:nowrap}
+ .row b.sc span{display:inline}
+ #fine{padding:64px 0 76px}
+ #fine .fine{margin-bottom:38px}
+}
+@media(min-width:700px){.lato{row-gap:22px}.car{grid-row:1/3}.lato .a{align-self:end}.lato .b{align-self:start}#dove .villa{margin-bottom:0}}
